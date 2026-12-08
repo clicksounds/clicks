@@ -1,0 +1,14 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "paulaction.pauls-wooting-clicks-v2",
+    "version": 1,
+    "packgen": true,
+    "type": "Useful",
+    "name": "Pauls Wooting Clicks V2",
+    "authors": [
+        {
+            "name": "PaulAction",
+            "gdAccountID": 37627187
+        }
+    ]
+}
