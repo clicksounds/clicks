@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "neiro.exens-sayodevice-o3c",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Exens SayoDevice O3C",
     "authors": [

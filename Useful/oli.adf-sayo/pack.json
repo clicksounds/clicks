@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "oli.adf-sayo",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "adf-sayo",
     "description": "The SayoDevice that oli (adf) is using with the Outemu Pink Magnetic Switches.",

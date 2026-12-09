@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "promi3ls.fahhhhh",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Meme",
     "name": "FAHHHHH",
     "description": "FAHHHH is a cool sound for geodash and i hope u enjoy it bc it very cooooooooool",

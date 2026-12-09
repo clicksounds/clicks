@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "ian.ians-mobile-taps",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Ians Mobile Taps",
     "authors": [

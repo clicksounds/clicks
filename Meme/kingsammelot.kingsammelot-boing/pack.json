@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "kingsammelot.kingsammelot-boing",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Meme",
     "name": "KingSammelot Boing",
     "authors": [

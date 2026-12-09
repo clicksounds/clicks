@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "uyla.uyla-spam",
-    "packcon": true,
+    "generator": "Packcon",
     "type": "Useful",
     "name": "Uyla Spam",
     "authors": [

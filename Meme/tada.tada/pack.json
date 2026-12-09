@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "tada.tada",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Meme",
     "name": "tada",
     "description": "tada",

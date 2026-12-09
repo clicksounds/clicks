@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "caapie.razor-huntsman-v4",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "razor huntsman v4",
     "authors": [

@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "nicnicboss.nicnicboss-sayo",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "NicNicBoss SayoDevice",
     "description": "An unexpectedly large SayoDevice clickpack by NicNicBoss (on ZCB server). 70 sounds in total cut by Andarian (me) on mobile.",

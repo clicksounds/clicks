@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "nywall.blueswitch-v2",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Blueswitch V2",
     "description": "Clicks recorded and cut by nywall. V2/Remake version of the blueswitch (dexp blazing pro keyboard).",

@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "glvssy.steam-deck-triggers",
-    "packcon": true,
+    "generator": "Packcon",
     "type": "Useful",
     "name": "Steam Deck Triggers",
     "description": "ehh steam deck user… second retry :p",

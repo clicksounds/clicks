@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "surge.sayo-click-pack-v4",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Sayo Click pack V4",
     "authors": [

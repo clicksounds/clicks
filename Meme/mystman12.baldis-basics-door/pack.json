@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "mystman12.baldis-basics-door",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Meme",
     "name": "Baldis Basics Door",
     "authors": [

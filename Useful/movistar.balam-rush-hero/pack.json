@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "movistar.balam-rush-hero",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Balam Rush Hero",
     "authors": [

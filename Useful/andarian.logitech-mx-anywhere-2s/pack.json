@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarian.logitech-mx-anywhere-2s",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Logitech MX Anywhere 2S",
     "authors": [

@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "m4rk.m4rks-logitech-g502",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "m4rks Logitech G502",
     "authors": [

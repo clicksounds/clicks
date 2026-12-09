@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "paqoe.paqoe-keyboard",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Paqoe Keyboard",
     "authors": [

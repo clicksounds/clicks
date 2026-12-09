@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarianwx.andarians-minus-key",
-    "packcon": true,
+    "generator": "Packcon",
     "type": "Useful",
     "name": "Andarians minus key",
     "authors": [

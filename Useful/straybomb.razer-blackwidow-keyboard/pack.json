@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "straybomb.razer-blackwidow-keyboard",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Razer Blackwidow Keyboard",
     "authors": [

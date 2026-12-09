@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "icedagger.icedaggers-keypad-0-click",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Icedaggers KeyPad 0 Click",
     "description": "I made this for fun because I have nothing else to do in my spare time. Also half the sounds are different because my key is broken.",

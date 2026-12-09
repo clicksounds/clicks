@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "oli.razer-huntsman-black-analog-switches",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Razer Huntsman Black Analog Switches",
     "authors": [

@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "xenithael.cap-gun-clicks",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Cap Gun Clicks",
     "description": "Click sounds from a cap gun. 5 click sounds, 5 release sounds.",

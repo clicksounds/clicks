@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "unknown.alloy-fps-pro-uparrow",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Alloy Fps Pro UpArrow",
     "authors": [

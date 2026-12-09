@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "fazessz.sayodevice-gateron-jade-pro",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "sayodevice gateron jade pro",
     "description": "the best clickpack, realistic clicks, very nice sounds.",

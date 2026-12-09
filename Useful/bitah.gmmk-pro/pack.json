@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "bitah.gmmk-pro",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "GMMK Pro",
     "description": "gmmk pro keyboard with hmx latte switches",

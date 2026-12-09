@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "isaac.logitech-g413-tkl",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Logitech G413 TKL",
     "authors": [

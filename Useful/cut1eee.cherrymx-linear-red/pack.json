@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "cut1eee.cherrymx-linear-red",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "CherryMX Linear Red",
     "description": "CherryMX's Red key.",

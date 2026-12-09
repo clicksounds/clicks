@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "unknown.spongebob-bwomp",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Meme",
     "name": "Spongebob Bwomp",
     "description": "Uploaded for raytrayce",

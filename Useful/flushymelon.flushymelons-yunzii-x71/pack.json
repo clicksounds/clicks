@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "flushymelon.flushymelons-yunzii-x71",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Flushymelons Yunzii x71",
     "description": "the click sounds of my keyboard",

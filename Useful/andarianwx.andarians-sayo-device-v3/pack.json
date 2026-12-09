@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarianwx.andarians-sayo-device-v3",
-    "packcon": true,
+    "generator": "Packcon",
     "type": "Useful",
     "name": "Andarians sayo device v3",
     "authors": [

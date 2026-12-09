@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarian.cheap-logitech-mouse",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Cheap logitech mouse",
     "authors": [

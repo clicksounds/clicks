@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "unknown.sweet-kitty-meow",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Meme",
     "name": "Sweet kitty meow",
     "description": "just for cat sound",

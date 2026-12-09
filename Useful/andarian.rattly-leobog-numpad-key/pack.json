@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarian.rattly-leobog-numpad-key",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "rattly leobog numpad key",
     "description": "Rattly numpad key with the Leobog Graywood V3 shaft switch. Clicks made all by Andarian (me).",

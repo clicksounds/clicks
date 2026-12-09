@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarian.keychron-k4-up-arrow",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Keychron K4 Up Arrow",
     "description": "another keyboard clickpack by me. i don't know what was im doing, but im bored.",

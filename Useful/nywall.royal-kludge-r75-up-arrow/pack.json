@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "nywall.royal-kludge-r75-up-arrow",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Royal Kludge R75 Up Arrow",
     "description": "a very nice sound of a royal kludge.",

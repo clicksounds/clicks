@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarian.deepwooting-spam-version",
-    "packcon": true,
+    "generator": "Packcon",
     "type": "Useful",
     "name": "Deepwooting spam version",
     "description": "very good clickpack for spam souns very well",

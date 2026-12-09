@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "nicnicboss.nicnicboss-logitech-g502-v2",
     "version": 2,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "NicNicBoss Logitech G502 V2",
     "description": "remake of nicnicboss g502!",

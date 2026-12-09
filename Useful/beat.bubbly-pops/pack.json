@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "beat.bubbly-pops",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Bubbly Pops",
     "description": "Former default pack of the Click Sounds mod. Made with help from zxset.",

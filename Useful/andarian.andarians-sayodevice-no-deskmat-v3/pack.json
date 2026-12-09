@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "andarian.andarians-sayodevice-no-deskmat-v3",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Andarians SayoDevice no deskmat v3",
     "authors": [

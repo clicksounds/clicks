@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "ayso.ajazz-ak680max-fn-key",
-    "packcon": true,
+    "generator": "Packcon",
     "type": "Useful",
     "name": "Ajazz ak680max fn key",
     "authors": [

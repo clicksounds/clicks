@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "yesimapotato.yesimapotatos-laptop-left-ctrl",
     "version": 1,
-    "packmak": true,
+    "generator": "Packmak by Zeo",
     "type": "Useful",
     "name": "yesimapotato’s laptop left ctrl",
     "description": "",

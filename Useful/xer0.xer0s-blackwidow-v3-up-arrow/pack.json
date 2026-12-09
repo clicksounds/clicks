@@ -1,7 +1,7 @@
 {
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "xer0.xer0s-blackwidow-v3-up-arrow",
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "Xer0s Blackwidow V3 up arrow",
     "authors": [

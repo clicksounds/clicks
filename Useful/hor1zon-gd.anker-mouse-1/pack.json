@@ -2,7 +2,7 @@
     "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
     "id": "hor1zon-gd.anker-mouse-1",
     "version": 1,
-    "packgen": true,
+    "generator": "Packgen",
     "type": "Useful",
     "name": "ANKER Mouse 1",
     "description": "For legit players only !!! (Made In Ukraine)",
