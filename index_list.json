@@ -3569,6 +3569,22 @@
         ]
       },
       {
+        "name": "WPopoff November 2026",
+        "id": "wpopoff.wpopoff-november-2026",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "WPopoff",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
         "name": "Wardhs Akko Cream Blue spacebar",
         "id": "wardh.wardhs-akko-cream-blue-spacebar",
         "version": 1,
