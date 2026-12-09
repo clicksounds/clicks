@@ -1,0 +1,13 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "wpopoff.wpopoff-november-2026",
+    "version": 1,
+    "packgen": true,
+    "type": "Useful",
+    "name": "WPopoff November 2026",
+    "authors": [
+        {
+            "name": "WPopoff"
+        }
+    ]
+}
