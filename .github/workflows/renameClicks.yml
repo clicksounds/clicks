@@ -166,6 +166,11 @@ jobs:
 
           rm "$tmp_file"
 
+          jq --slurpfile cfg manifest.config.json \
+            '{Meta: {minCSVersion: $cfg[0].minCSVersion, featuredIds: $cfg[0].featuredIds}, Packs: .}' \
+            index_list.json > index_list.new.json
+          mv index_list.new.json index_list.json
+
       - name: Commit Generated index_list.json
         run: |
           git config user.name "Clicksounds Site"

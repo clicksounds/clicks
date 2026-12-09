@@ -263,7 +263,7 @@
 
         async function loadSoundsData() {
             const response = await fetch(indexListDataPath);
-            return await response.json();
+            return (await response.json()).Packs;
         }
 
         async function downloadPack(category, id) {
@@ -337,7 +337,7 @@
         async function getCachedSoundsData() {
             if (!cachedSoundsData) {
                 const response = await fetch(indexListDataPath);
-                cachedSoundsData = await response.json();
+                cachedSoundsData = (await response.json()).Packs;
             }
             return cachedSoundsData;
         }
