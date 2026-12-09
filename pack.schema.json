@@ -23,13 +23,9 @@
       "type": "integer",
       "minimum": 1
     },
-    "packgen": {
-		  "type": "boolean",
-		  "description": "Indicates if a pack was made using pack generator. This is important for debugging. It must be enabled only on click packs made using pack generator."
-	  },
-    "packcon": {
-      "type": "boolean",
-      "description": "Indicates if a pack was made using pack converter. This is important for debugging. It must be enabled only on click packs made using pack converter."
+    "generator": {
+      "description": "The tool used to create the click pack. This should only be filled automatically by a tool, and not manually set.",
+      "type": "string"
     },
     "type": {
       "description": "Is this click pack a Meme, or is it Useful. Only allows \"Useful\" or \"Meme\" to be typed. (CASE SENSITIVE)",
