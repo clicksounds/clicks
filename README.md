@@ -5,3 +5,5 @@ This repository is where all the click sounds are stored!
 
 # Removal
 If you would like us to remove a sound due to copyright concerns or other issues, please send a direct message any index moderator in the [Discord server](https://discord.gg/tu98bsGA32).
+
+https://google.com
