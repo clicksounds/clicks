@@ -1,0 +1,15 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "ccatdude.ccatdudes-fake-sayo",
+    "version": 1,
+    "packgen": true,
+    "type": "Useful",
+    "name": "CCatdudes fake sayo",
+    "description": "yeah so uh its fake lmao but I like the sound",
+    "authors": [
+        {
+            "name": "CCatdude",
+            "gdAccountID": 38085816
+        }
+    ]
+}
