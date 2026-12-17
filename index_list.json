@@ -681,6 +681,24 @@
         ]
       },
       {
+        "name": "CCatdudes fake sayo",
+        "id": "ccatdude.ccatdudes-fake-sayo",
+        "version": 1,
+        "type": "Useful",
+        "description": "yeah so uh its fake lmao but I like the sound ",
+        "authors": [
+          {
+            "name": "CCatdude",
+            "gdAccountID": 38085816,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
         "name": "Cap Gun Clicks",
         "id": "xenithael.cap-gun-clicks",
         "version": 1,
