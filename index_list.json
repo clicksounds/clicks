@@ -3687,6 +3687,23 @@
         ]
       },
       {
+        "name": "Weird Keyboard",
+        "id": "lorenzgmd.weird-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "description": "Very weird ahh keyboard ",
+        "authors": [
+          {
+            "name": "LorenzGMD",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
         "name": "Whizkid05 Click Pack",
         "id": "whizkid05.whizkid05-click-pack",
         "version": 1,
