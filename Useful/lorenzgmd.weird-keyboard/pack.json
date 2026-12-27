@@ -1,0 +1,14 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "lorenzgmd.weird-keyboard",
+    "version": 1,
+    "generator": "Packmak by Zeo",
+    "type": "Useful",
+    "name": "Weird Keyboard",
+    "description": "Very weird ahh keyboard",
+    "authors": [
+        {
+            "name": "LorenzGMD"
+        }
+    ]
+}
