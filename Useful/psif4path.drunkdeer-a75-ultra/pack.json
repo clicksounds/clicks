@@ -1,0 +1,15 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "psif4path.drunkdeer-a75-ultra",
+    "version": 1,
+    "generator": "Packgen",
+    "type": "Useful",
+    "name": "DrunkDeer A75 Ultra",
+    "description": "The sound of a premium keyboard without any noise.",
+    "authors": [
+        {
+            "name": "Psif4Path",
+            "gdAccountID": 11826967
+        }
+    ]
+}
