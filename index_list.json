@@ -2913,6 +2913,24 @@
         ]
       },
       {
+        "name": "Sameh.444",
+        "id": "sameh444.sameh-444",
+        "version": 1,
+        "type": "Useful",
+        "description": "Sameh.444 clicks on Scs ",
+        "authors": [
+          {
+            "name": "Sameh444",
+            "gdAccountID": 40919570,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
         "name": "Samsung AA-MR1D9TB Mouse",
         "id": "imsgdo.aa-mr1d9tb",
         "version": 1,
