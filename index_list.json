@@ -1201,6 +1201,24 @@
         ]
       },
       {
+        "name": "DrunkDeer A75 Ultra",
+        "id": "psif4path.drunkdeer-a75-ultra",
+        "version": 1,
+        "type": "Useful",
+        "description": "The sound of a premium keyboard without any noise. ",
+        "authors": [
+          {
+            "name": "Psif4Path",
+            "gdAccountID": 11826967,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
         "name": "Electro Mouse",
         "id": "lofracotestinogd.electro-mouse",
         "version": 1,
