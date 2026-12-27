@@ -1,0 +1,13 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "aden.aden-click-pack",
+    "version": 1,
+    "packgen": true,
+    "type": "Useful",
+    "name": "Aden Click Pack",
+    "authors": [
+        {
+            "name": "Aden"
+        }
+    ]
+}
