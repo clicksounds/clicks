@@ -1,0 +1,13 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "dewbbs.dewbbs-clicks-2026",
+    "version": 1,
+    "packgen": true,
+    "type": "Useful",
+    "name": "Dewbbs Clicks 2026",
+    "authors": [
+        {
+            "name": "Dewbbs"
+        }
+    ]
+}
