@@ -86,6 +86,22 @@
         ]
       },
       {
+        "name": "Aden Click Pack",
+        "id": "aden.aden-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Aden",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
         "name": "Ajazz ak680max fn key",
         "id": "ayso.ajazz-ak680max-fn-key",
         "version": 1,
@@ -1050,6 +1066,22 @@
         "authors": [
           {
             "name": "Click Sounds",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
+        "name": "Dewbbs Clicks 2026",
+        "id": "dewbbs.dewbbs-clicks-2026",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Dewbbs",
             "type": "Main"
           }
         ],
