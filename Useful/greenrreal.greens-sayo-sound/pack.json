@@ -1,0 +1,15 @@
+{
+    "$schema": "https://clicksounds.github.io/clicks/pack.schema.json",
+    "id": "greenrreal.greens-sayo-sound",
+    "version": 1,
+    "generator": "Packgen",
+    "type": "Useful",
+    "name": "greens sayo sound",
+    "description": "this is how my sayodevice sounds. i wanted so that when i play my clicks sound accurate so uhh i made this",
+    "authors": [
+        {
+            "name": "greenrreal",
+            "gdAccountID": 29407403
+        }
+    ]
+}
