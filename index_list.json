@@ -4325,6 +4325,24 @@
         ]
       },
       {
+        "name": "greens sayo sound",
+        "id": "greenrreal.greens-sayo-sound",
+        "version": 1,
+        "type": "Useful",
+        "description": "this is how my sayodevice sounds. i wanted so that when i play my clicks sound accurate so uhh i made this ",
+        "authors": [
+          {
+            "name": "greenrreal",
+            "gdAccountID": 29407403,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ]
+      },
+      {
         "name": "iDisagrRee Mouse Pack",
         "id": "idisagrreee.idisagrree-mouse-pack",
         "version": 1,
